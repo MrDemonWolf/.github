@@ -31,7 +31,7 @@ Practical software. Thoughtful web work. Built in public.
 <tr>
 <td width="50%">
 <h3><a href="https://github.com/MrDemonWolf/conpaws">conpaws</a></h3>
-<p>Local-first furry convention companion with offline schedules, meetup reminders, friend sharing…</p>
+<p>Local-first furry convention companion for iOS and Android, with offline schedules, event…</p>
 <p><code>TypeScript</code> ⭐ 0</p>
 </td>
 <td width="50%">
