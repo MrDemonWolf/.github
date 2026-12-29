@@ -43,12 +43,12 @@ Practical software. Thoughtful web work. Built in public.
 <tr>
 <td width="50%">
 <h3><a href="https://github.com/MrDemonWolf/howlbox">howlbox</a></h3>
-<p>Customizable Twitch chat overlay for OBS with anonymous live chat, events, badges, and 7TV, BTTV…</p>
+<p>Show Twitch chat in OBS without signing in. Build a browser source URL with 31 themes, custom…</p>
 <p><code>TypeScript</code> ⭐ 1</p>
 </td>
 <td width="50%">
 <h3><a href="https://github.com/MrDemonWolf/dirework">dirework</a></h3>
-<p>Self-hosted Pomodoro timer, viewer task list, Twitch chat bot, and OBS overlays for co-working and…</p>
+<p>Pomodoro timer, viewer task list and Twitch chat bot with OBS overlays, for co-working and…</p>
 <p><code>TypeScript</code> ⭐ 4</p>
 </td>
 </tr>
